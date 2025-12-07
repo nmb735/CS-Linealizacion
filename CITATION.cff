@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Benelmekki"
+  given-names: "Nedal"
+  orcid: "https://orcid.org/0009-0003-1955-5006"
+- family-names: "Serra"
+  given-names: "Marc"
+  orcid: ""
+- family-names: "Arús"
+  given-names: "Adrià"
+  orcid: ""
+title: "CS: Linealización"
+date-released: 2025-11-23
+url: "https://github.com/nmb735/CS-Linealizacion"
